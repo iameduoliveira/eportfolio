@@ -1,13 +1,13 @@
 {
  "WxcwAEIAAAAJ": {
-  "fetched_at": "2026-11-12T02:30:08+00:00",
+  "fetched_at": "2026-11-26T23:23:48+00:00",
   "name": "Eduardo Oliveira",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 908,
-      "since_2021": 683
+      "all": 924,
+      "since_2021": 698
      }
     },
     {
@@ -46,7 +46,7 @@
     },
     {
      "year": 2014,
-     "citations": 9
+     "citations": 10
     },
     {
      "year": 2015,
@@ -78,11 +78,11 @@
     },
     {
      "year": 2022,
-     "citations": 52
+     "citations": 54
     },
     {
      "year": 2023,
-     "citations": 59
+     "citations": 60
     },
     {
      "year": 2024,
@@ -94,7 +94,7 @@
     },
     {
      "year": 2026,
-     "citations": 269
+     "citations": 282
     }
    ]
   },
@@ -105,7 +105,7 @@
     "authors": "N Wouters, J Downs, M Harrop, T Cox, E Oliveira, S Webber, F Vetere, ...",
     "publication": "DIS'16 location:Brisbane, Australia date:4-8 June 2016, 2016",
     "year": 2016,
-    "cites": 187
+    "cites": 189
    },
    {
     "title": "The importance and meaning of session behaviour in a MOOC",
@@ -113,7 +113,7 @@
     "authors": "PG de Barba, D Malekian, EA Oliveira, J Bailey, T Ryan, G Kennedy",
     "publication": "Computers & Education 146, 103772, 2020",
     "year": 2020,
-    "cites": 125
+    "cites": 127
    },
    {
     "title": "Enabling adaptive, personalised and context-aware interaction in a smart learning environment: Piloting the iCollab system",
@@ -129,7 +129,7 @@
     "authors": "EA Oliveira",
     "publication": "Universidade Federal de Pernambuco, 2008",
     "year": 2008,
-    "cites": 53
+    "cites": 54
    },
    {
     "title": "The dynamics of the self-regulation process in student-AI interactions: The case of problem-solving in programming education",
@@ -137,7 +137,7 @@
     "authors": "S López-Pernas, K Misiejuk, E Oliveira, M Saqr",
     "publication": "Proceedings of the 25th koli calling international conference on computing …, 2025",
     "year": 2025,
-    "cites": 31
+    "cites": 33
    },
    {
     "title": "AI, Explainable AI and Evaluative AI: Informed Data-Driven Decision-Making in Education",
@@ -156,20 +156,20 @@
     "cites": 24
    },
    {
+    "title": "Development and validation of a learning analytics rubric for self-regulated learning",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:9c2xU6iGI7YC",
+    "authors": "PG de Barba, EA Oliveira, N English",
+    "publication": "Educational technology research and development 73 (5), 3223-3245, 2025",
+    "year": 2025,
+    "cites": 21
+   },
+   {
     "title": "AI-powered peer review process: An approach to enhance computer science students’ engagement with code review in industry-based subjects",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:a9-T7VOCCH8C",
     "authors": "E Oliveira, S Rios, Z Jiang",
     "publication": "ASCILITE Publications, 184-194, 2023",
     "year": 2023,
     "cites": 21
-   },
-   {
-    "title": "Development and validation of a learning analytics rubric for self-regulated learning",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:9c2xU6iGI7YC",
-    "authors": "PG de Barba, EA Oliveira, N English",
-    "publication": "Educational technology research and development 73 (5), 3223-3245, 2025",
-    "year": 2025,
-    "cites": 20
    },
    {
     "title": "Exploring human-ai collaboration in educational contexts: Insights from writing analytics and authorship attribution",
@@ -196,20 +196,20 @@
     "cites": 17
    },
    {
+    "title": "Delving into the psychology of machines: Exploring the structure of self-regulated learning via LLM-generated survey responses",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:dBIO0h50nwkC",
+    "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
+    "publication": "Computers in Human Behavior, 108769, 2025",
+    "year": 2025,
+    "cites": 16
+   },
+   {
     "title": "Authorship Verification in software engineering education: Forget ChatGPT and focus on students' academic writing profiles",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:ipzZ9siozwsC",
     "authors": "S Rios, Y Zhang, E Oliveira",
     "publication": "ASCILITE Publications, 195-204, 2023",
     "year": 2023,
     "cites": 16
-   },
-   {
-    "title": "Delving into the psychology of machines: Exploring the structure of self-regulated learning via LLM-generated survey responses",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:dBIO0h50nwkC",
-    "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
-    "publication": "Computers in Human Behavior, 108769, 2025",
-    "year": 2025,
-    "cites": 14
    },
    {
     "title": "Assuring quality learning in a gen AI-integrated future: The role of adaptive capabilities",
@@ -220,20 +220,20 @@
     "cites": 13
    },
    {
+    "title": "An Introduction to Large Language Models in Education",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:WJVC3Jt7v1AC",
+    "authors": "E Oliveira, Y Song, M Saqr, S López-Pernas",
+    "publication": "Advanced Learning Analytics Methods: AI, Precision and Complexity, 2025",
+    "year": 2025,
+    "cites": 13
+   },
+   {
     "title": "Device nimbus: an intelligent middleware for smarter services for health and fitness",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:V3AGJWp-ZtQC",
     "authors": "EA Oliveira, M Kirley, JCB Fonseca, K Gama",
     "publication": "International Journal of Distributed Sensor Networks 11 (8), 454626, 2015",
     "year": 2015,
     "cites": 13
-   },
-   {
-    "title": "An Introduction to Large Language Models in Education",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:WJVC3Jt7v1AC",
-    "authors": "E Oliveira, Y Song, M Saqr, S López-Pernas",
-    "publication": "Advanced Learning Analytics Methods: AI, Precision and Complexity, 2025",
-    "year": 2025,
-    "cites": 12
    },
    {
     "title": "Towards explainable authorship verification: an approach to minimise academic misconduct in higher education",
@@ -276,6 +276,14 @@
     "cites": 10
    },
    {
+    "title": "Unpacking Vibe Coding: Help-Seeking Processes in Student-AI Interactions While Programming",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:Ehil0879vHcC",
+    "authors": "D Rinja, EA Oliveira, S López-Pernas, M Saqr, M Specht, K Misiejuk",
+    "publication": "International Conference on Artificial Intelligence in Education, 515-530, 2026",
+    "year": 2026,
+    "cites": 9
+   },
+   {
     "title": "Facets of AI personalization: A systematic review of fine-tuned large language models for teaching and learning",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:QYdC8u9Cj1oC",
     "authors": "K Misiejuk, S López-Pernas, EA Oliveira, J Delannoy, C Dujardin, ...",
@@ -300,14 +308,6 @@
     "cites": 9
    },
    {
-    "title": "Unpacking Vibe Coding: Help-Seeking Processes in Student-AI Interactions While Programming",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:Ehil0879vHcC",
-    "authors": "D Rinja, EA Oliveira, S López-Pernas, M Saqr, M Specht, K Misiejuk",
-    "publication": "International Conference on Artificial Intelligence in Education, 515-530, 2026",
-    "year": 2026,
-    "cites": 8
-   },
-   {
     "title": "The impact of cognitive load on students’ academic writing: an authorship verification investigation",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:evX43VCCuoAC",
     "authors": "E Oliveira, PG de Barba",
@@ -316,19 +316,19 @@
     "cites": 8
    },
    {
-    "title": "A Tool for Learning: Classroom Use-cases for Generative AI",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nrtMV_XWKgEC",
-    "authors": "C Honig, S Rios, E Oliveira",
-    "publication": "The Chemical Engineer, 2023",
-    "year": 2023,
-    "cites": 7
-   },
-   {
     "title": "Transitioning from motivational goal models to user stories within user-centred software design.",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:_Re3VWB3Y0AC",
     "authors": "EA Oliveira, V Maram, L Sterling",
     "publication": "RESOSY@ APSEC, 2021",
     "year": 2021,
+    "cites": 8
+   },
+   {
+    "title": "A Tool for Learning: Classroom Use-cases for Generative AI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nrtMV_XWKgEC",
+    "authors": "C Honig, S Rios, E Oliveira",
+    "publication": "The Chemical Engineer, 2023",
+    "year": 2023,
     "cites": 7
    },
    {
@@ -370,6 +370,14 @@
     "publication": "2009 International Conference of Soft Computing and Pattern Recognition, 687-690, 2009",
     "year": 2009,
     "cites": 6
+   },
+   {
+    "title": "Modeling observation lens in co-occurrence network analysis: Four window approaches and implementations",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:3htObqc8RwsC",
+    "authors": "K Misiejuk, EA Oliveira, Y Song, S López-Pernas, M Saqr",
+    "publication": "International Workshop on Transition Network Analysis, 34-50, 2026",
+    "year": 2026,
+    "cites": 5
    },
    {
     "title": "The AI Ally Project: Designing a human-centred AI tool for women's safety in online spaces",
@@ -420,19 +428,19 @@
     "cites": 5
    },
    {
-    "title": "Modeling observation lens in co-occurrence network analysis: Four window approaches and implementations",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:3htObqc8RwsC",
-    "authors": "K Misiejuk, EA Oliveira, Y Song, S López-Pernas, M Saqr",
-    "publication": "International Workshop on Transition Network Analysis, 34-50, 2026",
-    "year": 2026,
-    "cites": 4
-   },
-   {
     "title": "Scaffolding GenAI literacy and fluency at scale: A practical self-assessment framework for personalised learning",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:OTTXONDVkokC",
     "authors": "C Dal Ponte, N English, K Lyons, EA Oliveira",
     "publication": "Proceedings of the 1st International Workshop on AI Literacy Education For All, 2025",
     "year": 2025,
+    "cites": 4
+   },
+   {
+    "title": "Development of an online teaching-focused professional development program for junior teaching staff",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:7T2F9Uy0os0C",
+    "authors": "L Lam, R de Souza, C Sutton, EA Oliveira, G Currie, R Hoult, LM Esfahani, ...",
+    "publication": "Australasian Association for Engineering Education, 2021",
+    "year": 2021,
     "cites": 4
    },
    {
@@ -481,14 +489,6 @@
     "authors": "A Valentine, E Araujo Oliveira",
     "publication": "ASCILITE, 2023",
     "year": 2023,
-    "cites": 3
-   },
-   {
-    "title": "Development of an online teaching-focused professional development program for junior teaching staff",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:7T2F9Uy0os0C",
-    "authors": "L Lam, R de Souza, C Sutton, EA Oliveira, G Currie, R Hoult, LM Esfahani, ...",
-    "publication": "Australasian Association for Engineering Education, 2021",
-    "year": 2021,
     "cites": 3
    },
    {
@@ -580,6 +580,14 @@
     "cites": 1
    },
    {
+    "title": "Can AI deliver appropriate support for diverse student profiles?: A large-scale evaluation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nZcligLrVowC",
+    "authors": "S López-Pernas, E Oliveira, K Misiejuk, F Deriba, R Kaliisa, M Saqr",
+    "publication": "Computers in Human Behavior: Artificial Humans, 100357, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
     "title": "Predicting the Finish Before the Draft Ends: Continuous Forecasting of Writing Performance from Process Traces",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:OP4eGU-M3BUC",
     "authors": "K Yang, J Wei, Z Liang, M Raković, E Oliveira, D Gašević, G Chen",
@@ -640,14 +648,6 @@
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:Aul-kAQHnToC",
     "authors": "S López-Pernas, K Misiejuk, E Oliveira, M Saqr",
     "publication": "Open Educational Practices in the Artificial Intelligence Era, 225, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
-    "title": "Can AI deliver appropriate support for diverse student profiles?: A large-scale evaluation",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nZcligLrVowC",
-    "authors": "S López-Pernas, E Oliveira, K Misiejuk, F Deriba, R Kaliisa, M Saqr",
-    "publication": "Computers in Human Behavior: Artificial Humans, 100357, 2026",
     "year": 2026,
     "cites": 0
    },
@@ -753,6 +753,22 @@
     "authors": "E Oliveira, S Frankland",
     "publication": "Australian Biochemist 54 (2), 20-21, 2023",
     "year": 2023,
+    "cites": 0
+   },
+   {
+    "title": "Redesigning Software Architecture and Design Curriculum to Promote Professional Skills Among Software Engineering Students: An Experience Report",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:gVv57TyPmFsC",
+    "authors": "E Araujo Oliveira, A Valentine",
+    "publication": "AAEE, 2022",
+    "year": 2022,
+    "cites": 0
+   },
+   {
+    "title": "The Impact of Cognitive Load on Students’ Academic Writing: An Authorship Verification Investigation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nVrZBo8bIpAC",
+    "authors": "E Araujo Oliveira, P de Barba",
+    "publication": "Australasian Society for Computers in Learning in Tertiary Education (ASCILITE), 2022",
+    "year": 2022,
     "cites": 0
    },
    {
