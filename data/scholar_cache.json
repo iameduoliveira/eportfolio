@@ -1,13 +1,13 @@
 {
  "WxcwAEIAAAAJ": {
-  "fetched_at": "2026-11-26T23:23:48+00:00",
+  "fetched_at": "2026-12-01T21:16:50+00:00",
   "name": "Eduardo Oliveira",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 924,
-      "since_2021": 698
+      "all": 931,
+      "since_2021": 705
      }
     },
     {
@@ -90,7 +90,7 @@
     },
     {
      "year": 2025,
-     "citations": 156
+     "citations": 161
     },
     {
      "year": 2026,
@@ -113,7 +113,7 @@
     "authors": "PG de Barba, D Malekian, EA Oliveira, J Bailey, T Ryan, G Kennedy",
     "publication": "Computers & Education 146, 103772, 2020",
     "year": 2020,
-    "cites": 127
+    "cites": 128
    },
    {
     "title": "Enabling adaptive, personalised and context-aware interaction in a smart learning environment: Piloting the iCollab system",
@@ -161,7 +161,7 @@
     "authors": "PG de Barba, EA Oliveira, N English",
     "publication": "Educational technology research and development 73 (5), 3223-3245, 2025",
     "year": 2025,
-    "cites": 21
+    "cites": 22
    },
    {
     "title": "AI-powered peer review process: An approach to enhance computer science students’ engagement with code review in industry-based subjects",
@@ -188,20 +188,20 @@
     "cites": 18
    },
    {
+    "title": "Delving into the psychology of machines: Exploring the structure of self-regulated learning via LLM-generated survey responses",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:dBIO0h50nwkC",
+    "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
+    "publication": "Computers in Human Behavior, 108769, 2025",
+    "year": 2025,
+    "cites": 18
+   },
+   {
     "title": "LLMs for Explainable Artificial Intelligence: Automating Natural Language Explanations of Predictive Analytics Models",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:IRz6iEL74y4C",
     "authors": "S López-Pernas, Y Song, E Oliveira, M Saqr",
     "publication": "Advanced learning analytics methods: AI, precision and complexity, 2025",
     "year": 2025,
     "cites": 17
-   },
-   {
-    "title": "Delving into the psychology of machines: Exploring the structure of self-regulated learning via LLM-generated survey responses",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:dBIO0h50nwkC",
-    "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
-    "publication": "Computers in Human Behavior, 108769, 2025",
-    "year": 2025,
-    "cites": 16
    },
    {
     "title": "Authorship Verification in software engineering education: Forget ChatGPT and focus on students' academic writing profiles",
@@ -249,7 +249,7 @@
     "authors": "PG de Barba, EA Oliveira, X Hu",
     "publication": "Annual Conference of the Australasian Society for Computers in Learning in …, 2022",
     "year": 2022,
-    "cites": 11
+    "cites": 12
    },
    {
     "title": "Writing analytics across essay tasks with different cognitive load demands",
@@ -257,7 +257,7 @@
     "authors": "G Oliveira, E., Conijn, R., De Barba, P., Trezise, K., van Zaanen, M., & Kennedy",
     "publication": null,
     "year": 2020,
-    "cites": 11
+    "cites": 12
    },
    {
     "title": "i-collaboration 3.0: um framework de apoio ao desenvolvimento de Ambientes Distribuídos de Aprendizagem Sensíveis ao Contexto",
@@ -308,6 +308,14 @@
     "cites": 9
    },
    {
+    "title": "A Tool for Learning: Classroom Use-cases for Generative AI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nrtMV_XWKgEC",
+    "authors": "C Honig, S Rios, E Oliveira",
+    "publication": "The Chemical Engineer, 2023",
+    "year": 2023,
+    "cites": 8
+   },
+   {
     "title": "The impact of cognitive load on students’ academic writing: an authorship verification investigation",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:evX43VCCuoAC",
     "authors": "E Oliveira, PG de Barba",
@@ -322,14 +330,6 @@
     "publication": "RESOSY@ APSEC, 2021",
     "year": 2021,
     "cites": 8
-   },
-   {
-    "title": "A Tool for Learning: Classroom Use-cases for Generative AI",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nrtMV_XWKgEC",
-    "authors": "C Honig, S Rios, E Oliveira",
-    "publication": "The Chemical Engineer, 2023",
-    "year": 2023,
-    "cites": 7
    },
    {
     "title": "Um Survey sobre Plataformas de Mediação de Dados para Internet das Coisas",
