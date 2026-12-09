@@ -1,13 +1,13 @@
 {
  "WxcwAEIAAAAJ": {
-  "fetched_at": "2026-12-01T21:16:50+00:00",
+  "fetched_at": "2026-12-09T04:38:29+00:00",
   "name": "Eduardo Oliveira",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 931,
-      "since_2021": 705
+      "all": 948,
+      "since_2021": 722
      }
     },
     {
@@ -18,8 +18,8 @@
     },
     {
      "i10_index": {
-      "all": 22,
-      "since_2021": 18
+      "all": 24,
+      "since_2021": 20
      }
     }
    ],
@@ -90,11 +90,11 @@
     },
     {
      "year": 2025,
-     "citations": 161
+     "citations": 162
     },
     {
      "year": 2026,
-     "citations": 282
+     "citations": 295
     }
    ]
   },
@@ -105,7 +105,7 @@
     "authors": "N Wouters, J Downs, M Harrop, T Cox, E Oliveira, S Webber, F Vetere, ...",
     "publication": "DIS'16 location:Brisbane, Australia date:4-8 June 2016, 2016",
     "year": 2016,
-    "cites": 189
+    "cites": 190
    },
    {
     "title": "The importance and meaning of session behaviour in a MOOC",
@@ -137,7 +137,7 @@
     "authors": "S López-Pernas, K Misiejuk, E Oliveira, M Saqr",
     "publication": "Proceedings of the 25th koli calling international conference on computing …, 2025",
     "year": 2025,
-    "cites": 33
+    "cites": 34
    },
    {
     "title": "AI, Explainable AI and Evaluative AI: Informed Data-Driven Decision-Making in Education",
@@ -161,7 +161,15 @@
     "authors": "PG de Barba, EA Oliveira, N English",
     "publication": "Educational technology research and development 73 (5), 3223-3245, 2025",
     "year": 2025,
-    "cites": 22
+    "cites": 23
+   },
+   {
+    "title": "Delving into the psychology of machines: Exploring the structure of self-regulated learning via LLM-generated survey responses",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:dBIO0h50nwkC",
+    "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
+    "publication": "Computers in Human Behavior, 108769, 2025",
+    "year": 2025,
+    "cites": 23
    },
    {
     "title": "AI-powered peer review process: An approach to enhance computer science students’ engagement with code review in industry-based subjects",
@@ -169,7 +177,7 @@
     "authors": "E Oliveira, S Rios, Z Jiang",
     "publication": "ASCILITE Publications, 184-194, 2023",
     "year": 2023,
-    "cites": 21
+    "cites": 22
    },
    {
     "title": "Exploring human-ai collaboration in educational contexts: Insights from writing analytics and authorship attribution",
@@ -185,14 +193,6 @@
     "authors": "E Oliveira, M Mohoni, S López-Pernas, M Saqr",
     "publication": "Educational Technology & Society 29 (2), 100-117, 2026",
     "year": 2026,
-    "cites": 18
-   },
-   {
-    "title": "Delving into the psychology of machines: Exploring the structure of self-regulated learning via LLM-generated survey responses",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:dBIO0h50nwkC",
-    "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
-    "publication": "Computers in Human Behavior, 108769, 2025",
-    "year": 2025,
     "cites": 18
    },
    {
@@ -268,6 +268,22 @@
     "cites": 11
    },
    {
+    "title": "Unpacking Vibe Coding: Help-Seeking Processes in Student-AI Interactions While Programming",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:Ehil0879vHcC",
+    "authors": "D Rinja, EA Oliveira, S López-Pernas, M Saqr, M Specht, K Misiejuk",
+    "publication": "International Conference on Artificial Intelligence in Education, 515-530, 2026",
+    "year": 2026,
+    "cites": 10
+   },
+   {
+    "title": "Investigating validity and generalisability in trace-based measurement of self-regulated learning: A multidisciplinary study",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8d8msizDQcsC",
+    "authors": "Y Song, E Oliveira, P De Barba, M Kirley, P Thompson",
+    "publication": "Proceedings of the 15th International Learning Analytics and Knowledge …, 2025",
+    "year": 2025,
+    "cites": 10
+   },
+   {
     "title": "ForUX: um modelo de fórum de discussão para representações fidedignas de idéias",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:d1gkVwhDpl0C",
     "authors": "EA Oliveira, A Azevedo, J Fonseca, M Godoy, C Alves, AS Gomes",
@@ -276,26 +292,10 @@
     "cites": 10
    },
    {
-    "title": "Unpacking Vibe Coding: Help-Seeking Processes in Student-AI Interactions While Programming",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:Ehil0879vHcC",
-    "authors": "D Rinja, EA Oliveira, S López-Pernas, M Saqr, M Specht, K Misiejuk",
-    "publication": "International Conference on Artificial Intelligence in Education, 515-530, 2026",
-    "year": 2026,
-    "cites": 9
-   },
-   {
     "title": "Facets of AI personalization: A systematic review of fine-tuned large language models for teaching and learning",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:QYdC8u9Cj1oC",
     "authors": "K Misiejuk, S López-Pernas, EA Oliveira, J Delannoy, C Dujardin, ...",
     "publication": "Available at SSRN 5287369, 2025",
-    "year": 2025,
-    "cites": 9
-   },
-   {
-    "title": "Investigating validity and generalisability in trace-based measurement of self-regulated learning: A multidisciplinary study",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8d8msizDQcsC",
-    "authors": "Y Song, E Oliveira, P De Barba, M Kirley, P Thompson",
-    "publication": "Proceedings of the 15th International Learning Analytics and Knowledge …, 2025",
     "year": 2025,
     "cites": 9
    },
@@ -308,19 +308,19 @@
     "cites": 9
    },
    {
-    "title": "A Tool for Learning: Classroom Use-cases for Generative AI",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nrtMV_XWKgEC",
-    "authors": "C Honig, S Rios, E Oliveira",
-    "publication": "The Chemical Engineer, 2023",
-    "year": 2023,
-    "cites": 8
-   },
-   {
     "title": "The impact of cognitive load on students’ academic writing: an authorship verification investigation",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:evX43VCCuoAC",
     "authors": "E Oliveira, PG de Barba",
     "publication": "Annual Conference of the Australasian Society for Computers in Learning in …, 2022",
     "year": 2022,
+    "cites": 9
+   },
+   {
+    "title": "A Tool for Learning: Classroom Use-cases for Generative AI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nrtMV_XWKgEC",
+    "authors": "C Honig, S Rios, E Oliveira",
+    "publication": "The Chemical Engineer, 2023",
+    "year": 2023,
     "cites": 8
    },
    {
@@ -388,6 +388,14 @@
     "cites": 5
    },
    {
+    "title": "Scaffolding GenAI literacy and fluency at scale: A practical self-assessment framework for personalised learning",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:OTTXONDVkokC",
+    "authors": "C Dal Ponte, N English, K Lyons, EA Oliveira",
+    "publication": "Proceedings of the 1st International Workshop on AI Literacy Education For All, 2025",
+    "year": 2025,
+    "cites": 5
+   },
+   {
     "title": "Enhancing automated peer code reviews in software engineering education with context-aware generative AI",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:4hFrxpcac9AC",
     "authors": "P Patel, S Rios, A Valentine, E Oliveira",
@@ -426,14 +434,6 @@
     "publication": "Proceedings of the 25th Annual International Conference of the IEEE …, 2003",
     "year": 2003,
     "cites": 5
-   },
-   {
-    "title": "Scaffolding GenAI literacy and fluency at scale: A practical self-assessment framework for personalised learning",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:OTTXONDVkokC",
-    "authors": "C Dal Ponte, N English, K Lyons, EA Oliveira",
-    "publication": "Proceedings of the 1st International Workshop on AI Literacy Education For All, 2025",
-    "year": 2025,
-    "cites": 4
    },
    {
     "title": "Development of an online teaching-focused professional development program for junior teaching staff",
@@ -478,7 +478,7 @@
    {
     "title": "University learning partnerships: Enhancing learning, enabling innovation and addressing challenges in schools",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:XvxMoLDsR5gC",
-    "authors": "A Samson, EA Oliveira",
+    "authors": "A Samson, E Oliveira",
     "publication": "People, partnerships and pedagogies. Proceedings ASCILITE, 531-535, 2023",
     "year": 2023,
     "cites": 3
@@ -520,6 +520,14 @@
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:yqoGN6RLRZoC",
     "authors": "D Wu, K Misiejuk, S López-Pernas, G Chen, M Saqr, E Oliveira",
     "publication": "International Conference on Artificial Intelligence in Education, 469-478, 2026",
+    "year": 2026,
+    "cites": 2
+   },
+   {
+    "title": "AI-Assisted Code Review as a Scaffold for Code Quality and Self-Regulated Learning: An Experience Report",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:KbBQZpvPDL4C",
+    "authors": "E Oliveira, M Fu, P Thongtanunam, S López-Pernas, M Saqr",
+    "publication": "Proceedings of the IEEE/ACM 48th International Conference on Software …, 2026",
     "year": 2026,
     "cites": 2
    },
@@ -572,6 +580,14 @@
     "cites": 2
    },
    {
+    "title": "It Takes Two to Vibe Code: Profiling Student-AI Programming Interactions Processes and Their High Order Structure",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:lvd772isFD0C",
+    "authors": "K Misiejuk, S López-Pernas, E Oliveira, D Rinja, M Saqr",
+    "publication": "Proceedings of the 26th Koli Calling International Conference on Computing …, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
     "title": "Comparing human and LLM ordered coding of qualitative data: How coding differences cascade through temporal analysis",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8xutWZnSdmoC",
     "authors": "K Misiejuk, S López-Pernas, EA Oliveira, B Eagan, M Saqr",
@@ -588,6 +604,14 @@
     "cites": 1
    },
    {
+    "title": "GenAI as a learning partner: Supporting self-regulated learning over time without replacing effort",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:a3BOlSfXSfwC",
+    "authors": "Y Song, P de Barba, E Oliveira",
+    "publication": "Learning Letters 8, 73-73, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
     "title": "Predicting the Finish Before the Draft Ends: Continuous Forecasting of Writing Performance from Process Traces",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:OP4eGU-M3BUC",
     "authors": "K Yang, J Wei, Z Liang, M Raković, E Oliveira, D Gašević, G Chen",
@@ -596,10 +620,10 @@
     "cites": 1
    },
    {
-    "title": "AI-Assisted Code Review as a Scaffold for Code Quality and Self-Regulated Learning: An Experience Report",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:KbBQZpvPDL4C",
-    "authors": "E Oliveira, M Fu, P Thongtanunam, S López-Pernas, M Saqr",
-    "publication": "Proceedings of the IEEE/ACM 48th International Conference on Software …, 2026",
+    "title": "The GenAI Skill Bypass: Mapping Divergent Pathways of University Students and Staff AI Literacy",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:F9fV5C73w3QC",
+    "authors": "E Oliveira, N English, T Ryan, K Misiejuk, C Ponte, S López-Pernas, ...",
+    "publication": "arXiv preprint arXiv:2607.05411, 2026",
     "year": 2026,
     "cites": 1
    },
@@ -618,14 +642,6 @@
     "publication": "European Conference on Technology Enhanced Learning, 477-482, 2012",
     "year": 2012,
     "cites": 1
-   },
-   {
-    "title": "It Takes Two to Vibe Code: Profiling Student-AI Programming Interactions Processes and Their High Order Structure",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:lvd772isFD0C",
-    "authors": "K Misiejuk, S López-Pernas, E Oliveira, D Rinja, M Saqr",
-    "publication": "Proceedings of the 26th Koli Calling International Conference on Computing …, 2026",
-    "year": 2026,
-    "cites": 0
    },
    {
     "title": "A GitHub Proxy Framework for Promoting SRL and Student Agency in Software Engineering Capstones",
@@ -652,26 +668,10 @@
     "cites": 0
    },
    {
-    "title": "GenAI as a learning partner: Supporting self-regulated learning over time without replacing effort",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:a3BOlSfXSfwC",
-    "authors": "Y Song, P de Barba, E Oliveira",
-    "publication": "Learning Letters 8, 73-73, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
     "title": "Modeling Dynamics of Learning and Learners with the Transition Network Analysis Toolkit",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:P7Ujq4OLJYoC",
     "authors": "K Misiejuk, S López-Pernas, E Araujo Oliveira, M Saqr",
     "publication": "International Conference on Artificial Intelligence in Education, 9-15, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
-    "title": "The GenAI Skill Bypass: Mapping Divergent Pathways of University Students and Staff AI Literacy",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:F9fV5C73w3QC",
-    "authors": "E Oliveira, N English, T Ryan, K Misiejuk, C Ponte, S López-Pernas, ...",
-    "publication": "arXiv preprint arXiv:2607.05411, 2026",
     "year": 2026,
     "cites": 0
    },
